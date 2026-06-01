@@ -1,0 +1,49 @@
+.navbar {
+  position: fixed;
+
+  top: 0;
+
+  width: 83%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 20px 50px;
+
+  background: rgba(0, 119, 182, 0.8);
+
+  backdrop-filter: blur(10px);
+
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+
+  font-size: 32px;
+}
+
+.nav-links {
+  display: flex;
+
+  gap: 30px;
+
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 18px;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #90e0ef;
+}
