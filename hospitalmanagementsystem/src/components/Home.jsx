@@ -4,8 +4,8 @@ import bgImage from "../assets/accuray.jpg";
 
 function Home() {
   return (
-    <div
-      className="home"
+
+    <section id="home" className="home"
       style={{
         backgroundImage: `url(${bgImage})`,
       }}
@@ -23,7 +23,7 @@ function Home() {
 
       </div>
 
-    </div>
+    </section>
   );
 }
 

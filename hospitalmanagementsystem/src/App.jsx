@@ -12,7 +12,7 @@ import Doctors from "./components/Doctors.jsx";
 
 import Appointment from "./Appointment.jsx";
 
-import Footer from "./Footer.jsx";
+import Contact from "./Contact.jsx";
 function App() {
   return (
 
@@ -32,7 +32,7 @@ function App() {
 
 <Appointment/>
 
-<Footer/>      
+<Contact/>      
     </div>
 
   );

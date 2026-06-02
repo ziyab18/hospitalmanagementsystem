@@ -90,3 +90,18 @@
 
   transform: scale(1.03);
 }
+
+@media(max-width:768px){
+  .appointment-section {
+
+  min-height: 100vh;
+
+  width: 223%;
+
+  background: white;
+
+  padding: 100px 20px;
+
+  text-align: center;
+}
+}

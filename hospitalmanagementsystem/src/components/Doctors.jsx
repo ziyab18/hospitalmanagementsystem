@@ -6,7 +6,7 @@ import doctor4 from "../assets/doctor4.jpg";
 
 function Doctors(){
     return(
-        <section className="doctor-section">
+        <section id="doctors" className="doctor-section">
             <h1> Our Expert Doctor</h1>
             <p className="doctor-text">
                 Experienced specialist dedicated to your health
